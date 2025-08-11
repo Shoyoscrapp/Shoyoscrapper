@@ -1,0 +1,2 @@
+# Shoyoscrapper
+Mi Shoyoscrapper script
